@@ -18,7 +18,7 @@ class DummyClient:
 
 
 class DummyVisualFeatures:
-    CAPTION = object()
+    READ = object()
 
 
 def patch_client(monkeypatch, behavior: str, status: int | None = None, message: str = ""):

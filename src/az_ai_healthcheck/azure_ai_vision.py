@@ -88,7 +88,7 @@ def check_azure_ai_vision(
     try:
         client.analyze(
             image_data=image_bytes,
-            visual_features=[VisualFeatures.CAPTION],
+            visual_features=[VisualFeatures.READ],
             # Not all versions support timeout or headers; rely on HTTP client defaults.
         )
         # If analyze returns without exception, consider success
