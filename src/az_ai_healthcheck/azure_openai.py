@@ -43,9 +43,7 @@ def check_azure_openai(
         "messages": [
             {"role": "system", "content": "health check"},
             {"role": "user", "content": "ping"},
-        ],
-        "max_tokens": 1,
-        "temperature": 0,
+        ]
     }
 
     try:
